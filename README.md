@@ -32,18 +32,6 @@ Proyek ini merupakan implementasi pipeline Machine Learning lengkap (*end-to-end
 
 ---
 
-## 📁 Struktur Berkas Hasil Output (Isi ZIP Paket Proyek)
-
-Apabila Anda mengunduh paket proyek ini (`Proyek_Machine_Learning.zip`), berikut adalah berkas utama yang wajib dilampirkan untuk proses penilaian otomatis oleh *reviewer*:
-
-| Nama Berkas | Deskripsi / Fungsi | kriteria Terkait |
-| :--- | :--- | :--- |
-| 📄 **`model_clustering`** | File model K-Means yang menyimpan aturan segmentasi cluster. | Kriteria 3 |
-| 📄 **`decision_tree_model.h5`** | File model Decision Tree untuk klasifikasi target. | Kriteria 5 |
-| 📊 **`data_training_clean.csv`** | Dataset hasil pembersihan yang sudah dilengkapi kolom `Target`. | Kriteria 4 |
-
----
-
 ## 🛠️ Panduan Instalasi & Menjalankan Proyek
 
 ### 1. Prasyarat Pustaka (Prerequisites)
